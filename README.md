@@ -1,12 +1,11 @@
-# Lumen PDF -> Markdown Studio
+# PDF -> Markdown
 
-Apple-inspired desktop-class experience for turning PDFs into clean Markdown. Upload a document, process everything locally for GDPR-safe workflows, and preview the result instantly inside an elegant glassmorphism UI.
+Upload a document, process everything locally, and preview the result instantly inside an elegant glassmorphism UI.
 
 ## Features
 
 - **Heuristic PDF -> Markdown engine** powered by `pdf-parse` with smart paragraph, list, and heading detection.
-- **Strictly local processing**: no API keys, no network calls, and no data leaves your machine—ideal for sensitive, GDPR-protected documents.
-- **Apple-esque interface** with glass cards, soft gradients, and fluid animations via Tailwind CSS and Framer Motion.
+- **Strictly local processing**: no API keys, no network calls, and no data leaves your machine—ideal for sensitive.
 - **Live Markdown preview** with typography styling plus raw source view, copy-to-clipboard, and `.md` download.
 - **Conversion insights**: surface document metadata, processing time, and non-blocking warnings.
 
@@ -58,9 +57,3 @@ Apple-inspired desktop-class experience for turning PDFs into clean Markdown. Up
 ## Deployment
 
 Deploy like any standard Next.js App Router project (Vercel, Netlify, Docker, etc.). The app performs all PDF processing locally by default.
-
-## Next Ideas
-
-- Add queueing with progress indicators for large PDFs.
-- Persist conversion history locally (IndexedDB) for quick access.
-- Explore local model integration (e.g., GGUF backends) via feature flags.
